@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
-PORT="${PORT:-8080}"
+PORT="${PORT:-3000}"
 WS_PATH="${WS_PATH:-/vless-ws}"
 cat > /tmp/config.json <<EOF
 {
